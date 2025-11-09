@@ -1,0 +1,60 @@
+
+#app[data-v-22ce9519] {      /* 选择具有该数据属性(data-v-22ce9519)的id为app的元素*/
+  font-family: 'Avenir', Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+html[data-v-22ce9519] {      /*根组件和布局组件，作用于整个html文档*/
+  min-height: 100vh;
+}
+*[data-v-22ce9519] {            /*通配符选择器，对该组件内所有元素设置盒模型*/
+  box-sizing: border-box;
+}
+
+pre[data-v-35c047fd]{         /*代码块基础样式*/
+}
+@media (max-width:500px){  /*响应式布局，当屏幕宽度小于500px的时候应用的样式,就是可以根据屏幕大小相应调整*/
+/*下面的属性中可能会有空着的现象，这里相当于是一个空的选择器，目前还用不到，之后如果用到了可以进行补充*/
+pre[data-v-35c047fd]{
+}
+}
+.code[data-v-35c047fd] {      
+  display: none;                   /*这里.code应该是隐藏元素*/
+}
+
+@media (max-width:500px){
+.resumeEditor[data-v-647e008b]{       /*简历编辑组件*/
+  background: #2d3748;            /* 简历背景色 */
+  color: #f7fafc;                  /* 简历文字颜色 */
+}
+}
+.htmlMode[data-v-647e008b] {
+  animation: flip 2s;				 /*翻转动画*/
+}
+@keyframes flip {                                  /*@是css的规则指令，这个是定义动画*/
+from {
+    opacity: 0;
+}
+to {
+    opacity: 1;
+}
+}
+*{margin: 0; padding: 0;}						/* *是css的通用选择器，就是重置并且设置所有元素的属性*/
+*{box-sizing: border-box;}
+*::before{box-sizing: border-box;}				/*为所有伪代码也设置盒模型*/
+*::after{box-sizing: border-box;}
+#app[data-v-53c8d54c] {                                            /*可以有不同的app，代表不同组件的样式，一个css文件中可以有很多的app样式*/
+  font-family: 'Avenir', Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh; position: relative;
+}
+html[data-v-53c8d54c] {
+  min-height: 100vh;
+}
+*[data-v-53c8d54c]{
+  box-sizing: border-box;
+}
+
+
+/*# sourceMappingURL=app.05505556d08b29c951aef21426afeae1.css.map*/
